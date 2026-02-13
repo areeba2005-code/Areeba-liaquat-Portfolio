@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+
+<meta
+  name="description"
+  content="Welcome to my portfolio. I am a 3rd year BS Software Engineering student and aspiring Frontend Developer skilled in HTML, CSS, JavaScript, Bootstrap, and Figma. I build responsive and user-friendly web interfaces. Explore my projects and feel free to contact me for internship opportunities and collaborations."
+/>
+
+    <!-- Google / Search Engine Tags -->
+<meta itemprop="name" content="Areeba Liaquat Portfolio">
+<meta itemprop="description" content="Welcome to my portfolio website. I am a front-end web developer and I specialize in creating user-friendly, responsive and accessible websites. Explore my projects, open-source work and contact me for any inquiries or collaborations.">
+
+    <!-- Preloading fonts for better performance -->
+
+    <link
+      rel="preload"
+      href="assets/fonts/Mona-Sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <link rel="stylesheet" href="style.css"  />
+    <script src="script.js" defer></script>
+
+
+</script>
+
+    <title>Areeba Liaquat Portfolio</title>
+  </head>
+
+  <body>
+    <!--toggle button for dark and light theme-->
+    <script>
+      const theme = localStorage.getItem("theme") || "dark";
+      document.body.classList.add(theme);
+    </script>
+
+
+
+    <header class="header">
+
+      <div class="menu-btn-container">
+        <div class="container">
+          <button type="button"  class="menu-btn">menu</button>
+        </div>
+      </div>
+
+      <nav class="nav hidden">
+        <ol class="nav-items">
+          <li class="nav-item"><a href="#">Home</a></li>
+          <li class="nav-item"><a href="#work">My Work</a></li>
+          <li class="nav-item"><a href="#skills">My Skills</a></li>
+          <li class="nav-item">
+            <a href="#contact" data-focused="last-focused">Contact</a>
+          </li>
+        </ol>
+      </nav>
+
+      <div class="container">
+        <div class="header-textbox">
+          <!-- My name and job title -->
+          <h1 class="h1">
+            <span>Hi, I'm Areeba Liaquat</span>
+            <span>Frontend Web Developer</span>
+          </h1>
+
+          <!-- a small introductory paragraph about myself -->
+          <p class="header-text">
+            A frontend developer and software engineering student with hands-on experience in HTML, CSS, Bootstrap, JavaScript, and Figma. I build responsive, user-friendly web interfaces and enjoy turning designs into clean,
+             functional websites while continuously learning modern frontend practices.
+          </p>
+
+          <div class="header-btns">
+            <a href="#contact" class="btn btn-cta">Hire me</a>
+            <a href="#work" class="btn btn-secondary">See my work</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+
+
+      <section class="work">
+        <div class="container">
+          <h2 class="h2" id="work">Selected Work</h2>
+          <div class="work-boxes">
+            <div class="work-box">
+              <div class="work-textbox">
+                <!--  project title  -->
+                <h3 class="h3">Etar Restaurant</h3>
+                <!-- Add small description of your project  -->
+                <p class="work-text">
+                 A one-page restaurant landing website built as a practice project
+                  to enhance my frontend development and UI design skills.
+                </p>
+                <!-- Add technologies you used to build the project -->
+                <ol class="work-technologies">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>BootStrap</li>
+                
+                </ol>
+
+                <div class="work-links">
+                  <!-- url of project in href attribute -->
+                  <a href="https://etar-restaurant.netlify.app/" target="_blank" rel="noopener" class="link"
+                    >Explore this project</a
+                  >
+                  <a
+                    href="https://github.com/areeba2005-code/Etar-Restaurant"
+                    target="_blank"
+                    rel="noopener"
+                    title="Source code"
+                  >
+                    <img
+                      src="assets/images/social-links/github.svg"
+                      alt="GitHub"
+                      loading="lazy"
+                    />
+                  </a>
+                </div>
+              </div>
+
+         <!--img src and alt attribute  -->
+
+              <picture class="work-img">
+                <img
+                  loading="lazy"
+                  src="assets/images/work/project 1.png"
+                  alt="Etar Restaurant"
+                />
+              </picture>
+            </div>
+            <div class="work-box">
+              <div class="work-textbox">
+                <!--project title here -->
+                <h3 class="h3">NEX GEN</h3>
+                <!-- Add small description of your project  -->
+
+                <p class="work-text">A corporate-style landing website designed as a practice project to enhance my frontend and UI skills.</p>
+                <ol class="work-technologies">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Bootstrap</li>
+                </ol>
+                <div class="work-links">
+                  <!-- Add url of project in href attribute -->
+                  <a href="https://nex-generation.netlify.app/" target="_blank" rel="noopener" class="link"
+                    >Explore this project</a
+                  >
+                  <a
+                    href="https://github.com/areeba2005-code/Nex-Gen/tree/main"
+                    target="_blank"
+                    rel="noopener"
+                    title="Source code"
+                  >
+                    <img
+                      src="assets/images/social-links/github.svg"
+                      alt="GitHub"
+                      loading="lazy"
+                    />
+                  </a>
+                </div>
+              </div>
+         <!-- Update img src and alt attribute  -->
+              <picture class="work-img">
+                <img
+                  loading="lazy"
+                  src="assets/images/work/project 2.png"
+                  alt="NEX GEN"
+                />
+              </picture>
+            </div>
+
+              <div class="work-box">
+              <div class="work-textbox">
+                <!--project title here -->
+                <h3 class="h3">Up Study</h3>
+                <!-- Add small description of your project  -->
+
+                <p class="work-text">A sleek and conversion-focused landing page crafted in WordPress with Elementor and Royal Addons.</p>
+                <ol class="work-technologies">
+                  <li>wordpress</li>
+                 
+                </ol>
+              </div>
+         <!-- Update img src and alt attribute  -->
+              <picture class="work-img">
+                <img
+                  loading="lazy"
+                  src="assets/images/work/project 4.png"
+                  alt="Up Study"
+                />
+              </picture>
+            </div>
+
+          </div>
+        </div>
+<br><br><br>
+<!--University Projects-->
+        <div class="container">
+          <h2 class="h2" id="work"> Academy Projects</h2>
+                    <div class="work-boxes">
+
+                        <div class="work-box">
+              <div class="work-textbox">
+                <!--project title here -->
+                <h3 class="h3">Triple Strike Game</h3>
+                <!-- Add small description of your project  -->
+
+                <p class="work-text"> This Tic-Tac-Toe game features a graphical user interface (GUI) where players can compete against a computer.
+                                       The game begins with a welcome screen that allows users to select their symbol (X or O).</p>
+                <ol class="work-technologies">
+                  <li>Java</li>
+                  
+                </ol>
+                <div class="work-links">
+                  <!-- Add url of project in href attribute -->
+                  <a href="https://github.com/Areeba-liaquat/TripleStrike" target="_blank" rel="noopener" class="link"
+                    >Explore this project</a
+                  >
+                  <a
+                    href="https://github.com/Areeba-liaquat/TripleStrike"
+                    target="_blank"
+                    rel="noopener"
+                    title="Source code"
+                  >
+                    <img
+                      src="assets/images/social-links/github.svg"
+                      alt="GitHub"
+                      loading="lazy"
+                    />
+                  </a>
+                </div>
+              </div>
+         <!-- Update img src and alt attribute  -->
+              <picture class="work-img">
+                <img
+                  loading="lazy"
+                  src="assets/images/work/project 3.png"
+                  alt="NEX GEN"
+                />
+              </picture>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <section class="skills">
+        <div class="container">
+          <h2 class="h2" id="skills">My Toolkit</h2>
+          <div class="skills-imgs">
+                <img src="assets/images/skills/figma.png" alt="figma" class="skills-img" loading="lazy" title="figma">
+                <img src="assets/images/skills/wordpress.png" alt="wordpress" class="skills-img" loading="lazy" title="Wordpress">
+                <img src="assets/images/skills/Bootstrap.png" alt="BootStrap" class="skills-img" loading="lazy" title="BootStrap">
+                <img src="assets/images/skills/HTML5.png" alt="HTML" class="skills-img" loading="lazy" title="HTML">
+                <img src="assets/images/skills/CSS.webp" alt="CSS" class="skills-img" loading="lazy" title="CSS">
+                <img src="assets/images/skills/js.webp" alt="JavaScript" class="skills-img" loading="lazy" title="JavaScript">
+                <img src="assets/images/skills/java logo.png" alt="Java" class="skills-img" loading="lazy" title="Java">
+
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact">
+        <div class="container">
+          <h2 class="h2" id="contact">Send Message</h2>
+          <div class="contact-content">
+            <div class="contact-textbox">
+              <!-- Please comment this component if you're not available for hire -->
+              <strong href="#" class="hire-alert">
+                <span class="indicator"></span>
+                Available for hire
+              </strong>
+              <p class="contact-text">
+                I’m a 3rd year BS Software Engineering student with a strong interest in frontend development. 
+                I enjoy building clean and user-friendly web interfaces while continuously improving my skills 
+                through practice projects. I like turning ideas into real designs and focus on creating responsive 
+                and visually appealing layouts as I grow my experience in web development.
+              </p>
+            </div>
+            <form action="https://formsubmit.co/areebaliaquat164@gmail.com" method="post" class="contact-form" >
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" required />
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  required
+                  inputmode="email"
+                />
+              </div>
+              <div class="form-field">
+                <label for="message">How can I help you?</label>
+                <textarea name="message" id="message" required></textarea>
+              </div>
+              <input type="hidden" name="_captcha" value="false">
+              <!--<input type="hidden" name="_next" value="https://github.com/areeba2005-code/portfolio/blob/main/Areeba%20portfolio/thankyou.html">-->
+
+              <input type="hidden" name="_template" value="table">
+
+              <button type="submit" class="btn btn-cta" >Send</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+
+          <nav>
+            <ol class="footer-links">
+              <li class="footer-link">
+                <a title="GitHub" href="https://github.com/areeba2005-code" target="_blank" rel="noopener"
+                  ><img
+                    loading="lazy"
+                    src="assets/images/social-links/github.svg"
+                    alt="GitHub"
+                /></a>
+              </li>
+
+              </li>
+              <li class="footer-link">
+                <a title="Linkedin" href="https://www.linkedin.com/in/areeba-liaquat-421614371/" target="_blank" rel="noopener"
+                  ><img
+                    loading="lazy"
+                    src="assets/images/social-links/linkedin.svg"
+                    alt="Linkedin"
+                /></a>
+              </li>
+
+                  <li class="footer-link">
+                <a title="Gmail" href="https://mail.google.com/mail/?view=cm&fs=1&to=areebaliaquat164@gmail.com" target="_blank" rel="noopener"
+                  ><img
+                    loading="lazy"
+                    src="assets/images/social-links/gmail.svg"
+                    alt="Gmail"
+                /></a>
+              </li>
+            </ol>
+          </nav>
+          <label class="theme-switch" for="theme-switch">
+            <span>Dark Theme</span>
+            <input type="checkbox" id="theme-switch" role="switch"/>
+          </label>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
